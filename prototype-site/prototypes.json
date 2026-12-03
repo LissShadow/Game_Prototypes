@@ -66,5 +66,38 @@
       "en"
     ],
     "version": "0.27"
+  },
+  {
+    "id": "grab-the-demiurge",
+    "title": {
+      "ru": "Grab the Demiurge!",
+      "en": "Grab the Demiurge!"
+    },
+    "category": {
+      "ru": "Визуальная новелла · ИИ-триллер",
+      "en": "Visual novel · AI thriller"
+    },
+    "description": {
+      "ru": "Встреча с другом из сети оборачивается провалом в памяти. Ты приходишь в себя в незнакомой комнате, где тебя уже ждут чай и слишком знакомый голос. Уют здесь обманчив.",
+      "en": "A meeting with an online friend ends in a gap in your memory. You wake in an unfamiliar room, greeted by tea and a voice you know all too well. Comfort is not the same as safety."
+    },
+    "image": "assets/grab-the-demiurge-cover.webp",
+    "file": "games/grab-the-demiurge/index.html",
+    "tags": {
+      "ru": [
+        "Визуальная новелла",
+        "Психологический триллер",
+        "ИИ"
+      ],
+      "en": [
+        "Visual novel",
+        "Psychological thriller",
+        "AI"
+      ]
+    },
+    "languages": [
+      "ru",
+      "en"
+    ]
   }
 ]
