@@ -99,5 +99,38 @@
       "ru",
       "en"
     ]
+  },
+  {
+    "id": "all-chemistry",
+    "title": {
+      "ru": "All-Chemistry",
+      "en": "All-Chemistry"
+    },
+    "category": {
+      "ru": "Образовательная лаборатория",
+      "en": "Educational laboratory"
+    },
+    "description": {
+      "ru": "Исследуйте 118 элементов, проводите химические опыты и открывайте реакции в алхимической лаборатории.",
+      "en": "Explore 118 elements, experiment with chemistry, and discover reactions in an alchemy laboratory."
+    },
+    "image": "assets/all-chemistry-cover.webp",
+    "file": "games/all-chemistry/index.html",
+    "tags": {
+      "ru": [
+        "Химия",
+        "Алхимия",
+        "Эксперименты"
+      ],
+      "en": [
+        "Chemistry",
+        "Alchemy",
+        "Experiments"
+      ]
+    },
+    "languages": [
+      "ru",
+      "en"
+    ]
   }
 ]
